@@ -56,6 +56,8 @@ I build modern, responsive and user-friendly web experiences using web technolog
 
 💻 GitHub: [@MuhammadHassanAnsari](https://github.com/MuhammadHassanAnsari)
 
+💼 LinkedIn: [Connect With Me](https://www.linkedin.com/in/hassan-ansari-2059a3408/)
+
 ---
 
 ⭐ *Thanks for visiting my profile!*
