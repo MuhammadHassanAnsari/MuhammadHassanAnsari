@@ -1,16 +1,61 @@
-## Hi there 👋
+# 👋 Hi, I'm Hassan Ansari
 
-<!--
-**MuhammadHassanAnsari/MuhammadHassanAnsari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Web Developer | UI/UX Designer
 
-Here are some ideas to get you started:
+I build modern, responsive and user-friendly web experiences using web technologies. I also enjoy designing clean and intuitive user interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack & Tools
+
+### 🌐 Languages
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### 🎨 Frontend
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### 🎨 UI/UX Design
+![Adobe XD](https://img.shields.io/badge/Adobe_XD-FF61F6?style=flat-square&logo=adobexd&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+### 🛠️ Tools
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+## 👨‍💻 About Me
+
+- 💻 Web Developer focused on frontend development
+- 🌱 Currently learning and improving my JavaScript skills
+- 🚀 Building practical projects to improve my development skills
+- 📚 Always exploring new technologies and tools
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| **ParkSense** | Parking finder application built with HTML, CSS and JavaScript |
+| **Dashboard** | Dashboard project with a clean and organized interface |
+| **Weather App** | Weather application using JavaScript and Open-Meteo API |
+| **TO-DO List** | Task management application |
+
+🌐 **Portfolio:** [Visit My Portfolio](https://hassanansari20-eight.vercel.app/)
+
+## 📫 Connect With Me
+
+🌐 Portfolio: [hassanansari20-eight.vercel.app](https://hassanansari20-eight.vercel.app/)
+
+💻 GitHub: [@MuhammadHassanAnsari](https://github.com/MuhammadHassanAnsari)
+
+---
+
+⭐ *Thanks for visiting my profile!*
